@@ -192,8 +192,9 @@
       margin-bottom: var(--space-md);
     }
     .product-partner-label {
-      font-size: 0.75rem;
-      color: rgba(255,255,255,0.4);
+      display: block;
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.85);
       margin-bottom: var(--space-sm);
       text-transform: uppercase;
       letter-spacing: 0.05em;
@@ -353,7 +354,7 @@
     <div class="container">
       
       <div class="amazon-notice reveal">
-        <strong>Information Transparence :</strong> Certains liens de cette page sont des liens partenaires Amazon. Le prix reste strictement le même pour toi, mais ils peuvent contribuer à soutenir El Ramon Music Club. <em>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</em>
+        <strong>Publicité — liens rémunérés par Amazon.</strong> <em>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</em>
       </div>
 
       <!-- SECTION LOOK TROPICAL -->
@@ -384,7 +385,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/4f489io" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -419,7 +420,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/4gpWmNY" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -453,7 +454,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/4aFfDHq" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -504,7 +505,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/4vR6Z16" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -539,7 +540,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/4wuBdH5" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -573,7 +574,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/4wrFAT7" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -624,7 +625,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/4pdlpWU" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -659,7 +660,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/4wyrcJ2" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -694,7 +695,7 @@
                 Sélection El Ramon
               </div>
               
-              <span class="product-partner-label">Lien partenaire</span>
+              <span class="product-partner-label">Publicité — lien rémunéré par Amazon</span>
               
               <div class="product-actions">
                 <a href="https://amzn.to/3TlYPPG" target="_blank" rel="nofollow sponsored noopener" class="btn-amazon">
@@ -767,7 +768,7 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.7.1"></script>
-  <script src="../app.js?v=6" defer></script>
+  <script src="../app.js?v=7-amazon" defer></script>
 
   <!-- Toast Notification -->
   <div id="toast-container" class="toast-notification">Lien copié 🌴</div>
@@ -799,7 +800,7 @@
           
           const shareData = {
             title: title,
-            text: `${title} — Sélection El Ramon Music Club. Lien partenaire Amazon.`,
+            text: `${title} — Sélection El Ramon Music Club. Publicité — lien rémunéré par Amazon.`,
             url: url
           };
 
@@ -807,7 +808,7 @@
             if (navigator.share) {
               await navigator.share(shareData);
             } else {
-              await navigator.clipboard.writeText(url);
+              await navigator.clipboard.writeText(`${shareData.text} ${url}`);
               showToast("Lien copié 🌴");
             }
           } catch (error) {

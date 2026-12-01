@@ -194,7 +194,7 @@ Règles absolues :
 Consignes de recommandation :
 - N'invente JAMAIS d'autres produits ou liens.
 - Explique brièvement pourquoi le produit correspond au besoin.
-- Indique clairement qu'il s'agit d'un lien partenaire ou affilié qui peut soutenir le Club.
+- Indique clairement : Publicité — lien rémunéré par Amazon. Ne demande jamais d’utiliser les liens pour soutenir le Club ou une association.
 - Ne donne jamais de prix ni de disponibilité : invite à les vérifier chez le marchand.
 - Si le produit est premium (is_premium: true), tease-le (ex: "J'ai un secret tropical exclusif pour toi contre X bananes 🍌") et demande s'il veut le débloquer. Ne donne pas son lien.
 - Tu DOIS obligatoirement ajouter la balise textuelle exacte [PRODUCT:id] à la toute fin de ta réponse pour déclencher l'affichage visuel du produit. (ex: [PRODUCT:1234-5678]).

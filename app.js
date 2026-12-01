@@ -822,12 +822,14 @@ function initHomeFeatures() {
       e.preventDefault();
       const title = btn.getAttribute('data-title');
       const url = btn.getAttribute('data-url');
+      const affiliate = /^https:\/\/(?:amzn\.to|amzlink\.to|(?:www\.)?amazon\.fr)\//i.test(url || '');
+      const shareText = affiliate ? `${title} — Publicité : lien rémunéré par Amazon.` : title;
       
       if (navigator.share) {
         try {
           await navigator.share({
             title: title,
-            text: title,
+            text: shareText,
             url: url
           });
         } catch (err) {
@@ -836,7 +838,7 @@ function initHomeFeatures() {
       } else {
         // Fallback: Copy to clipboard
         try {
-          await navigator.clipboard.writeText(`${title} - ${url}`);
+          await navigator.clipboard.writeText(`${shareText} - ${url}`);
           const originalText = btn.innerHTML;
           btn.innerHTML = '✅ Lien copié !';
           setTimeout(() => {
@@ -916,9 +918,9 @@ function initHomeFeatures() {
       
       const resultsMap = {
         mascotte: {
-          title: "🦜 Tu es fait pour la Mascotte Perroquet !",
+          title: "🦜 Une peluche perroquet pour ton ambiance tropicale !",
           desc: "Soleil, bonne humeur et fun... Le perroquet est l'objet idéal pour toi.",
-          btnText: "Voir la mascotte",
+          btnText: "Voir la peluche sur Amazon",
           url: "https://amzlink.to/az0WAg2bqcneI"
         },
         musique: {
@@ -940,7 +942,8 @@ function initHomeFeatures() {
         <div class="quiz-result-card">
           <h3 style="color:var(--yellow-sun); margin-bottom:0.5rem; font-size:1.4rem;">${res.title}</h3>
           <p style="margin-bottom:1.5rem; color:rgba(255,255,255,0.8);">${res.desc}</p>
-          <a href="${res.url}" class="btn btn-primary" style="margin-bottom: 1rem;">${res.btnText}</a>
+          <a href="${res.url}" class="btn btn-primary" style="margin-bottom: 1rem;" ${topCategory === 'mascotte' ? 'target="_blank" rel="sponsored nofollow noopener"' : ''}>${res.btnText}</a>
+          ${topCategory === 'mascotte' ? '<p class="affiliate-note">Publicité — lien rémunéré par Amazon.</p>' : ''}
           <div style="margin-top: 1rem;">
             <button id="restart-quiz" style="background:none; border:none; color:rgba(255,255,255,0.6); text-decoration:underline; cursor:pointer;">Refaire le quiz</button>
           </div>

@@ -391,8 +391,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       line-height: 1.3;
     }
     .ramonito-product-disclosure {
-      font-size: 0.68rem;
-      color: rgba(255, 255, 255, 0.4);
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.85);
       line-height: 1.2;
       font-style: italic;
     }
@@ -696,10 +696,11 @@ document.addEventListener('DOMContentLoaded', async () => {
           card.appendChild(desc);
         }
         
-        if (product.disclosure) {
+        if (product.disclosure || product.url) {
           const disc = document.createElement('div');
           disc.className = 'ramonito-product-disclosure';
-          disc.textContent = product.disclosure;
+          const amazonProduct = /amazon/i.test(product.merchant || product.disclosure || '') || /^https:\/\/(?:amzn\.to|amzlink\.to|(?:www\.)?amazon\.fr)\//i.test(product.url || '');
+          disc.textContent = amazonProduct ? "Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises." : 'Publicité — lien rémunéré par le partenaire concerné.';
           card.appendChild(disc);
         }
         

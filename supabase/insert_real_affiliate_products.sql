@@ -24,7 +24,7 @@ INSERT INTO public.affiliate_products (
   'HISDERN Hommes Funky Hawaïenne Chemises A Manches Courtes Poche Avant Vacances Ete Aloha Imprimé Plage Casual Hawaii Chemise S-2XL — Sélection El Ramon Music Club.',
   false,
   0,
-  'Lien partenaire Amazon : le prix reste le même pour toi, et ce lien aide à soutenir le club.'
+  'Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.'
 ),
 (
   'fa82f4dc-7d04-4c8d-8a5e-bb12e752945d',
@@ -36,7 +36,7 @@ INSERT INTO public.affiliate_products (
   'Enlision Chemise cotton Hawaïenne Homme Manches Courtes Chemises à Fleurs Casual Été Imprimé Hawaii de Plage Vacances avec Poche S-4XL — Sélection El Ramon Music Club.',
   false,
   0,
-  'Lien partenaire Amazon : le prix reste le même pour toi, et ce lien aide à soutenir le club.'
+  'Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.'
 ),
 (
   '7b9cde56-6a7f-4b0d-b8d9-2c7891e4ab6d',
@@ -48,7 +48,7 @@ INSERT INTO public.affiliate_products (
   'Chemise Hawaïenne Homme 100% Coton — Sélection El Ramon Music Club.',
   false,
   0,
-  'Lien partenaire Amazon : le prix reste le même pour toi, et ce lien aide à soutenir le club.'
+  'Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.'
 ),
 (
   '3a987efc-c820-410a-9d22-124b89e3fca1',
@@ -60,7 +60,7 @@ INSERT INTO public.affiliate_products (
   'Djembe drum Bongo drum Hand drum Bush drum Percussion Kinder Fair Trade 30cm — Sélection El Ramon Music Club.',
   false,
   0,
-  'Lien partenaire Amazon : le prix reste le même pour toi, et ce lien aide à soutenir le club.'
+  'Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.'
 ),
 (
   '13c6732b-9769-4957-8546-b9c4b4ecfddd',
@@ -96,7 +96,7 @@ INSERT INTO public.affiliate_products (
   'Martin Smith Ukulélé Soprano 21 Pouces, Set Débutant Acoustique 4 Cordes pour Enfants et Adultes avec Housse et Livre d’Accords, Naturel — Sélection El Ramon Music Club.',
   false,
   0,
-  'Lien partenaire Amazon : le prix reste le même pour toi, et ce lien aide à soutenir le club.'
+  'Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.'
 ),
 (
   'e2ba4fd6-fa7b-489e-bca1-92b874ea3d5f',
@@ -108,7 +108,7 @@ INSERT INTO public.affiliate_products (
   '9 pièces Oiseaux tropicaux Découpages en nid d''abeille — Sélection El Ramon Music Club.',
   false,
   0,
-  'Lien partenaire Amazon : le prix reste le même pour toi, et ce lien aide à soutenir le club.'
+  'Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.'
 ),
 (
   '7ab89cd6-e82a-4bc9-bd24-118ba9ef3dca',
@@ -120,7 +120,7 @@ INSERT INTO public.affiliate_products (
   '32 Pièces Leis Hawaïens Décorations de Fête — Sélection El Ramon Music Club.',
   false,
   0,
-  'Lien partenaire Amazon : le prix reste le même pour toi, et ce lien aide à soutenir le club.'
+  'Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.'
 ),
 (
   '2bca489e-fa3b-4cd8-bca7-bb32ea7bd45c',

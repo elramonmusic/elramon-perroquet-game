@@ -58,6 +58,9 @@ export async function onRequestGet(context) {
       .slice(0, 3)
       .map(({ score, url, ...product }) => ({
         ...product,
+        disclosure: /amazon/i.test(product.merchant || '') || /^https:\/\/(?:amzn\.to|amzlink\.to|(?:www\.)?amazon\.fr)\//i.test(url || '')
+          ? "Publicité — lien rémunéré par Amazon. En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises."
+          : 'Publicité — lien rémunéré par le partenaire concerné.',
         url: product.is_premium ? null : url,
         landing_page: 'https://elramon-music-club.pages.dev/pages/selection-tropicale',
         price_policy: 'Vérifier le prix et la disponibilité chez le marchand. Ne jamais les inventer.',
@@ -66,7 +69,7 @@ export async function onRequestGet(context) {
     return jsonResponse({
       query,
       category: requestedCategory || null,
-      affiliate_notice: 'Les liens proposés peuvent être affiliés et aider à soutenir El Ramon Music Club.',
+      affiliate_notice: 'Publicité — les liens produits proposés sont rémunérés par Amazon.',
       products: ranked,
     });
   } catch (error) {

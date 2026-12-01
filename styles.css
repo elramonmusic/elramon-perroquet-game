@@ -1374,8 +1374,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .footer-affiliate-note {
-  font-size: 0.75rem;
-  color: rgba(255,255,255,0.55);
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.85);
   font-style: italic;
   margin-top: var(--space-sm);
 }
@@ -2444,9 +2444,10 @@ a:focus-visible {
   flex-wrap: wrap;
 }
 
+.affiliate-note,
 .mascot-promo-content .affiliate-note {
-  font-size: 0.8rem;
-  color: rgba(255,255,255,0.4);
+  font-size: 0.875rem;
+  color: rgba(255,255,255,0.85);
 }
 
 .mascot-promo-visual img {
